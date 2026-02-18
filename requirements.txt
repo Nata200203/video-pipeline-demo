@@ -1,0 +1,9 @@
+
+---
+
+# 📄 2️⃣ requirements.txt
+
+```txt
+pillow
+moviepy
+numpy

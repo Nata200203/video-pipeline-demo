@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.env
+*.json
+*.pkl
+token_youtube.pkl
+client_secret.json
